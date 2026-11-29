@@ -11,6 +11,11 @@ Updated for Simple Icons v16.39.0.
 
 - New icons: `aisdk`, `browserslist`, `eve`, `openvsx`.
 
+### Changed
+
+- Updated design: `docker`, `marko`, `netlify`, `nx`.
+- Added or updated brand guidelines: `docker`, `netlify`, `nx`.
+
 ## [1.22.0] (2026-11-15)
 
 [1.22.0]: https://github.com/agj/elm-simple-icons/compare/1.21.0..1.22.0
