@@ -10,7 +10,7 @@ module SimpleIcons exposing
     , aegisauthenticator, aeroflot, aeromexico
     , afdian, affine, aframe, afterpay, aftership
     , agentskills, agora
-    , aib, aidungeon, aiohttp, aiqfome, airasia, airbnb, airbrake, airbus, airbyte, aircall, aircanada, airchina, airfrance, airindia, airplayaudio, airplayvideo, airserbia, airtable, airtel, airtransat
+    , aib, aidungeon, aiohttp, aiqfome, airasia, airbnb, airbrake, airbus, airbyte, aircall, aircanada, airchina, airfrance, airindia, airplayaudio, airplayvideo, airserbia, airtable, airtel, airtransat, aisdk
     , ajv
     , akamai, akasaair, akaunting, akiflow
     , alacritty, alamy, albertheijn, albumoftheyear, alby, alchemy, aldinord, aldisud, alfred, algolia, algorand, alibabacloud, alibabadotcom, alienware, aliexpress, alipay, alist, allegro, alliedmodders, alltrails, almalinux, alphaxiv, alpinedotjs, alpinelinux, alternativeto, alwaysdata
@@ -33,7 +33,7 @@ module SimpleIcons exposing
     , bmcsoftware, bmw
     , bnbchain
     , boardgamegeek, boat, boehringeringelheim, boeing, bohemiainteractive, bombardier, bookalope, bookbub, bookingdotcom, bookmeter, bookmyshow, bookstack, boost, boosty, boots, bootstrap, borgbackup, bosch, bose, botblecms, boulanger, bower, box, boxysvg
-    , braintree, braintrust, brandfetch, brandfolder, brave, breaker, brenntag, brevo, brex, bricks, britishairways, broadcom, bruno
+    , braintree, braintrust, brandfetch, brandfolder, brave, breaker, brenntag, brevo, brex, bricks, britishairways, broadcom, browserslist, bruno
     , bsd, bspwm
     , bt
     , buddy, budibase, buefy, buffer, bugatti, bugcrowd, buhl, buildkite, builtbybit, bukalapak, bulma, bun, bungie, bunnydotnet, bunq, burgerking, burpsuite, burton, buymeacoffee, buysellads, buzzfeed
@@ -97,7 +97,7 @@ module SimpleIcons exposing
     , esbuild, esea, eslgaming, eslint, esotericsoftware, esphome, espressif, esri
     , etcd, ethereum, ethers, ethiopianairlines, etihadairways, etsy
     , europeanunion
-    , eventstore, evernote, everydotorg
+    , eve, eventstore, evernote, everydotorg
     , excalidraw, exercism, exordo, exoscale, expedia, expensify, expertsexchange, expo, express, expressdotcom, expressvpn
     , eyeem
     , f1
@@ -252,7 +252,7 @@ module SimpleIcons exposing
     , omadacloud, omarchy
     , oneplus, onestream, onlyfans, onlyoffice, onnx, onstar
     , oomol
-    , opel, open3d, openaccess, openaigym, openapiinitiative, openbadges, openbao, openbsd, openbugbounty, opencage, opencode, opencollective, opencontainersinitiative, opencritic, opencv, openfaas, opengl, openhab, openid, openjdk, openjsfoundation, openlayers, openmediavault, openmined, opennebula, openproject, openrouter, openscad, opensea, opensearch, opensourcehardware, opensourceinitiative, openssl, openstack, openstreetmap, opensuse, opentelemetry, opentext, opentofu, opentui, openverse, openvpn, openwrt, openzeppelin, openzfs, opera, operagx, opnsense, oppo, opsgenie, opslevel, optimism, optuna
+    , opel, open3d, openaccess, openaigym, openapiinitiative, openbadges, openbao, openbsd, openbugbounty, opencage, opencode, opencollective, opencontainersinitiative, opencritic, opencv, openfaas, opengl, openhab, openid, openjdk, openjsfoundation, openlayers, openmediavault, openmined, opennebula, openproject, openrouter, openscad, opensea, opensearch, opensourcehardware, opensourceinitiative, openssl, openstack, openstreetmap, opensuse, opentelemetry, opentext, opentofu, opentui, openverse, openvpn, openvsx, openwrt, openzeppelin, openzfs, opera, operagx, opnsense, oppo, opsgenie, opslevel, optimism, optuna
     , orange, orchardcore, orcid, oreilly, org, organicmaps, origin, ory
     , osano, osf, osgeo, oshkosh, osmand, osmc, osu
     , otto
@@ -457,7 +457,7 @@ slug names that start with a digit are prepended with `n_`.
 @docs aegisauthenticator, aeroflot, aeromexico
 @docs afdian, affine, aframe, afterpay, aftership
 @docs agentskills, agora
-@docs aib, aidungeon, aiohttp, aiqfome, airasia, airbnb, airbrake, airbus, airbyte, aircall, aircanada, airchina, airfrance, airindia, airplayaudio, airplayvideo, airserbia, airtable, airtel, airtransat
+@docs aib, aidungeon, aiohttp, aiqfome, airasia, airbnb, airbrake, airbus, airbyte, aircall, aircanada, airchina, airfrance, airindia, airplayaudio, airplayvideo, airserbia, airtable, airtel, airtransat, aisdk
 @docs ajv
 @docs akamai, akasaair, akaunting, akiflow
 @docs alacritty, alamy, albertheijn, albumoftheyear, alby, alchemy, aldinord, aldisud, alfred, algolia, algorand, alibabacloud, alibabadotcom, alienware, aliexpress, alipay, alist, allegro, alliedmodders, alltrails, almalinux, alphaxiv, alpinedotjs, alpinelinux, alternativeto, alwaysdata
@@ -480,7 +480,7 @@ slug names that start with a digit are prepended with `n_`.
 @docs bmcsoftware, bmw
 @docs bnbchain
 @docs boardgamegeek, boat, boehringeringelheim, boeing, bohemiainteractive, bombardier, bookalope, bookbub, bookingdotcom, bookmeter, bookmyshow, bookstack, boost, boosty, boots, bootstrap, borgbackup, bosch, bose, botblecms, boulanger, bower, box, boxysvg
-@docs braintree, braintrust, brandfetch, brandfolder, brave, breaker, brenntag, brevo, brex, bricks, britishairways, broadcom, bruno
+@docs braintree, braintrust, brandfetch, brandfolder, brave, breaker, brenntag, brevo, brex, bricks, britishairways, broadcom, browserslist, bruno
 @docs bsd, bspwm
 @docs bt
 @docs buddy, budibase, buefy, buffer, bugatti, bugcrowd, buhl, buildkite, builtbybit, bukalapak, bulma, bun, bungie, bunnydotnet, bunq, burgerking, burpsuite, burton, buymeacoffee, buysellads, buzzfeed
@@ -544,7 +544,7 @@ slug names that start with a digit are prepended with `n_`.
 @docs esbuild, esea, eslgaming, eslint, esotericsoftware, esphome, espressif, esri
 @docs etcd, ethereum, ethers, ethiopianairlines, etihadairways, etsy
 @docs europeanunion
-@docs eventstore, evernote, everydotorg
+@docs eve, eventstore, evernote, everydotorg
 @docs excalidraw, exercism, exordo, exoscale, expedia, expensify, expertsexchange, expo, express, expressdotcom, expressvpn
 @docs eyeem
 @docs f1
@@ -699,7 +699,7 @@ slug names that start with a digit are prepended with `n_`.
 @docs omadacloud, omarchy
 @docs oneplus, onestream, onlyfans, onlyoffice, onnx, onstar
 @docs oomol
-@docs opel, open3d, openaccess, openaigym, openapiinitiative, openbadges, openbao, openbsd, openbugbounty, opencage, opencode, opencollective, opencontainersinitiative, opencritic, opencv, openfaas, opengl, openhab, openid, openjdk, openjsfoundation, openlayers, openmediavault, openmined, opennebula, openproject, openrouter, openscad, opensea, opensearch, opensourcehardware, opensourceinitiative, openssl, openstack, openstreetmap, opensuse, opentelemetry, opentext, opentofu, opentui, openverse, openvpn, openwrt, openzeppelin, openzfs, opera, operagx, opnsense, oppo, opsgenie, opslevel, optimism, optuna
+@docs opel, open3d, openaccess, openaigym, openapiinitiative, openbadges, openbao, openbsd, openbugbounty, opencage, opencode, opencollective, opencontainersinitiative, opencritic, opencv, openfaas, opengl, openhab, openid, openjdk, openjsfoundation, openlayers, openmediavault, openmined, opennebula, openproject, openrouter, openscad, opensea, opensearch, opensourcehardware, opensourceinitiative, openssl, openstack, openstreetmap, opensuse, opentelemetry, opentext, opentofu, opentui, openverse, openvpn, openvsx, openwrt, openzeppelin, openzfs, opera, operagx, opnsense, oppo, opsgenie, opslevel, optimism, optuna
 @docs orange, orchardcore, orcid, oreilly, org, organicmaps, origin, ory
 @docs osano, osf, osgeo, oshkosh, osmand, osmc, osu
 @docs otto
@@ -1089,6 +1089,7 @@ allIcons =
         , ( "airtable", airtable )
         , ( "airtel", airtel )
         , ( "airtransat", airtransat )
+        , ( "aisdk", aisdk )
         , ( "ajv", ajv )
         , ( "akamai", akamai )
         , ( "akasaair", akasaair )
@@ -1417,6 +1418,7 @@ allIcons =
         , ( "bricks", bricks )
         , ( "britishairways", britishairways )
         , ( "broadcom", broadcom )
+        , ( "browserslist", browserslist )
         , ( "bruno", bruno )
         , ( "bsd", bsd )
         , ( "bspwm", bspwm )
@@ -1928,6 +1930,7 @@ allIcons =
         , ( "etihadairways", etihadairways )
         , ( "etsy", etsy )
         , ( "europeanunion", europeanunion )
+        , ( "eve", eve )
         , ( "eventstore", eventstore )
         , ( "evernote", evernote )
         , ( "everydotorg", everydotorg )
@@ -3149,6 +3152,7 @@ allIcons =
         , ( "opentui", opentui )
         , ( "openverse", openverse )
         , ( "openvpn", openvpn )
+        , ( "openvsx", openvsx )
         , ( "openwrt", openwrt )
         , ( "openzeppelin", openzeppelin )
         , ( "openzfs", openzfs )
@@ -5660,6 +5664,22 @@ airtransat =
     toIcon "Air Transat"
         "#172B54"
         [ S.path [ Sa.d "M17.611 0c-2.931.916-5.68 3.434-8.474 6.137C5.564 6.32 1.672 7.74 1.26 7.969c4.122 2.152 5.129 3.115 5.129 3.115s-1.374 3.938-1.649 6.457c.916-2.244 2.702-5.312 3.801-6.777-1.511-1.237-4.35-2.565-4.35-2.565s2.244-.962 6.733-1.191c0 0 1.878-3.619 6.687-7.008zm-2.244 3.344c-.412.87-1.146 2.793-1.283 4.213 3.16.229 5.312.963 5.312.963s-3.205 1.19-4.992 2.609c.32.779 1.055 3.07 1.467 4.855-.687-.64-2.748-2.336-4.26-3.252C9.596 13.511 4.1 18.962 1.031 24c1.328-1.374 5.267-5.817 10.58-9.023 1.1.64 6.137 3.939 6.137 3.939s-1.1-5.862-1.512-7.236c1.558-1.054 4.214-2.52 6.733-3.3-3.527-1.419-7.832-1.784-7.832-1.784s-.09-1.1.23-3.252z" ]
+            []
+        ]
+
+
+{-| Logo icon for “AI SDK”. Its default color is `#000000`.
+
+(No license information.)
+
+[Brand guidelines.](https://vercel.com/legal/terms)
+
+-}
+aisdk : Icon
+aisdk =
+    toIcon "AI SDK"
+        "#000000"
+        [ S.path [ Sa.d "M6.227 15.295H4.965l-.547-1.56H1.81l-.55 1.56H0l2.376-6.59H3.85Zm3.915-5.54h-1.06v4.49h1.115v1.049H6.753v-1.048h1.124V9.754H6.81V8.705h3.33Zm10.563-1.05a3.295 3.295 0 0 1 0 6.59H14.59a3.295 3.295 0 1 1 0-6.59zm-6.117.707a2.59 2.59 0 1 0 0 5.177h6.12a2.59 2.59 0 0 0 0-5.177zm.09.94c.705 0 1.185.432 1.262 1.07l-.679.037a.577.577 0 0 0-.602-.543c-.295 0-.503.15-.49.383.008.268.32.356.657.44.713.158 1.162.462 1.162.965 0 .604-.53.943-1.215.943-.77 0-1.317-.428-1.36-1.1l.683-.03c.058.34.3.562.696.562.303 0 .511-.12.504-.352-.003-.23-.2-.366-.694-.487-.69-.165-1.13-.441-1.13-.95 0-.577.481-.94 1.205-.94m2.78.074c1.03 0 1.604.57 1.604 1.589 0 1.013-.568 1.58-1.575 1.58h-1.12v-3.171zm2.65 1.383 1.153-1.383h.79l-1.166 1.397 1.235 1.772h-.77l-.91-1.318-.33.386v.932h-.71v-3.17h.71zm-3.064 1.214h.415c.615 0 .91-.327.91-1.013 0-.687-.294-1.013-.91-1.013h-.415Zm-14.881-.317h1.904L3.12 9.92Z" ]
             []
         ]
 
@@ -10438,6 +10458,20 @@ broadcom =
     toIcon "Broadcom"
         "#E31837"
         [ S.path [ Sa.d "M12 0c6.628 0 12 5.372 12 12a12 12 0 0 1-.56 3.63 13.641 13.641 0 0 0-.867-.388c-1.372-.546-2.629-.363-3.888.4 0 0-.459.28-.597.366-.586.37-1.14.717-1.672.717-.508 0-1.007-.135-1.218-1.117-.33-1.533-1.135-5.298-1.486-7.162-.206-1.097-.319-1.688-.436-2.088-.208-.706-.586-1.09-1.124-1.15 0 0-.084-.013-.152-.013-.068 0-.162.014-.162.014-.531.064-.907.447-1.114 1.15-.117.4-.23.99-.436 2.087-.351 1.864-1.156 5.63-1.486 7.162-.21.982-.71 1.117-1.218 1.117-.531 0-1.086-.348-1.672-.717-.138-.086-.597-.366-.597-.366-1.259-.763-2.516-.946-3.888-.4-.301.12-.586.251-.867.387A11.995 11.995 0 0 1 0 12C0 5.372 5.372 0 12 0m8.375 16.976c-.453.152-.855.42-1.256.672-.756.475-1.613 1.014-2.704 1.014-1.614 0-2.749-.964-3.112-2.647C13.023 14.712 12 9.793 12 9.793a496.28 496.28 0 0 1-1.303 6.222c-.362 1.683-1.497 2.647-3.112 2.647-1.09 0-1.946-.539-2.703-1.014-.401-.252-.804-.52-1.256-.672a2.319 2.319 0 0 0-1.414-.01c-.33.097-.644.234-.951.386C3.227 21.292 7.207 24 11.91 24s8.863-2.708 10.83-6.648a5.958 5.958 0 0 0-.95-.386 2.322 2.322 0 0 0-1.415.01" ]
+            []
+        ]
+
+
+{-| Logo icon for “Browserslist”. Its default color is `#FFD539`.
+
+License: MIT.
+
+-}
+browserslist : Icon
+browserslist =
+    toIcon "Browserslist"
+        "#FFD539"
+        [ S.path [ Sa.d "M11.27 0c-1.05.292-2.236 2.457-2.373 3.37-.53-.274-1.324-1.407-1.644-2.1-.757.602-1.324 2.857-1.196 4.08a6.8 6.8 0 0 1-2.245-1.506c-.557 1.661-.182 2.866.384 4.108-.649.118-1.982-.12-2.621-.43-.256 1.698 1.014 3.104 1.78 3.552-.602.273-1.762.41-2.702.474.365 1.407 1.91 2.209 2.922 2.757-.794.794-1.525 1.269-2.255 1.598a6.76 6.76 0 0 0 3.678 1.588c-.292.575-.939 1.808-1.423 2.355.96.22 3.35 0 3.678-.173-.228 1.123-.383 2.208 0 3.085.767-.347 2.43-1.36 3.013-1.77A3.54 3.54 0 0 0 11.946 24c.155-.848.986-2.31 1.46-2.583.339.566 1.679 2.054 2.71 2.054 0-.895.148-2.328.477-2.803.867.548 2.437 1.242 3.807.73-.603-.53-1.28-1.862-1.243-2.456 1.98-.383 3.205-1.533 3.542-2.893-2.093 1.01-5.483.664-7.322-1.612a20.2 20.2 0 0 0 6.784-2.423l.109-.09c.812-.595 1.67-1.828.52-2.485-.51-.292-1.077-.054-1.442.274a6.09 6.09 0 0 1-3.735-4.334c1.606-.697 3.5-.805 5.086-.212-2.263-2.383-4.874-2.894-6.463-2.894.174-.548.648-.785 1.297-1.46-2.09-.466-4.728.876-5.514 1.697C11.68 2.1 11.27.75 11.27 0m5.689 5.705a6.76 6.76 0 0 0 4.234 4.71c.56.273.56 1.05-.018 1.398-1.968 1.178-4.134 1.71-6.244 1.98-.523-.885-.84-2-.84-3.36 0-2.166 1.214-3.789 2.868-4.728m-.642 2.061c-.691.146-1.227.915-.894 1.695.267.626.995.916 1.626.646.63-.269.925-.994.658-1.62a1.23 1.23 0 0 0-.517-.582c.127.24.107.648-.21.783-.255.108-.565-.047-.694-.348a.62.62 0 0 1 .03-.574" ]
             []
         ]
 
@@ -15916,16 +15950,18 @@ dmm =
         ]
 
 
-{-| Logo icon for “Docker”. Its default color is `#2496ED`.
+{-| Logo icon for “Docker”. Its default color is `#6172FF`.
 
 (No license information.)
+
+[Brand guidelines.](https://www.docker.com/company/newsroom/media-resources/)
 
 -}
 docker : Icon
 docker =
     toIcon "Docker"
-        "#2496ED"
-        [ S.path [ Sa.d "M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z" ]
+        "#6172FF"
+        [ S.path [ Sa.d "M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" ]
             []
         ]
 
@@ -17774,6 +17810,22 @@ europeanunion =
     toIcon "European Union"
         "#003399"
         [ S.path [ Sa.d "M11.373 1.94 10.36 1.2h1.253L12 0l.387 1.2h1.253l-1.013.74.386 1.207L12 2.4l-1.013.747Zm1.254 20.86.386 1.2L12 23.26l-1.013.74.386-1.2-1.013-.74h1.253L12 20.853l.387 1.207h1.253ZM1.64 12.8l-1.013.747.386-1.2L0 11.627h1.253l.387-1.2.387 1.2h1.26l-1.02.746.386 1.2-1.013-.746Zm5.807-9.467.386 1.2L6.82 3.8l-1.013.74.386-1.2L5.18 2.6h1.253l.387-1.2.387 1.2H8.46Zm-4.78 3.08.386-1.2.394 1.2h1.22l-1.014.747.387 1.2-1.02-.747L2 8.36l.387-1.2-1.014-.747ZM1.387 16.84h1.28l.386-1.2.394 1.2h1.22l-1.014.747.387 1.2-1.02-.74-1.02.74.387-1.2-1.014-.747Zm4.806 4.56-1.013-.733h1.253l.387-1.2.387 1.2H8.46l-1.013.733.386 1.2-1.013-.74-1.013.74Zm16.794-9.027.386 1.2-1.013-.746-1.027.746.387-1.2-1.02-.746H22l.387-1.2.386 1.2H24Zm-6.434-9.04L15.54 2.6h1.253l.387-1.2.387 1.2h1.253l-1.013.733.386 1.2L17.18 3.8l-1.013.74.386-1.2Zm4 3.074.394-1.2.386 1.2h1.254l-.987.753.387 1.2-1.014-.747-1.02.747.387-1.2-1.007-.747Zm.78 10.433h1.254l-.987.747.387 1.2-1.014-.74-1.02.74.387-1.2-1.007-.747h1.254l.393-1.2.387 1.2zm-2.513 3.827-1.013.733.386 1.2-1.013-.74-1.013.74.386-1.2-1.013-.733h1.253l.387-1.2.387 1.2z" ]
+            []
+        ]
+
+
+{-| Logo icon for “eve”. Its default color is `#000000`.
+
+(No license information.)
+
+[Brand guidelines.](https://vercel.com/legal/terms)
+
+-}
+eve : Icon
+eve =
+    toIcon "eve"
+        "#000000"
+        [ S.path [ Sa.d "M0 8.25v1.2h10.725v-1.2Zm16 0-6 7.5h1.6l5-6.3H24v-1.2ZM0 11.4v1.2h5.5v-1.2Zm18.5 0v1.2H24v-1.2ZM0 14.55v1.2h6.5v-1.2Zm17.5 0v1.2H24v-1.2Z" ]
             []
         ]
 
@@ -30498,7 +30550,7 @@ markdown =
         ]
 
 
-{-| Logo icon for “Marko”. Its default color is `#2596BE`.
+{-| Logo icon for “Marko”. Its default color is `#CC0067`.
 
 (No license information.)
 
@@ -30506,8 +30558,8 @@ markdown =
 marko : Icon
 marko =
     toIcon "Marko"
-        "#2596BE"
-        [ S.path [ Sa.d "M15.4 5.46h-3.39l-2.3 3.77L7.4 5.46H4l-4 6.55 4 6.53h3.39l-4-6.54L5.7 8.23 8.01 12h3.39l2.31-3.78L16.03 12l-4.01 6.54h3.39l4-6.54zm4.6 0h-3.39l4 6.54-4.01 6.54h3.39L24 12z" ]
+        "#CC0067"
+        [ S.path [ Sa.d "M5.0205 9.7555a.45.45 0 0 0 0-.4565L3.4434 6.5946a.2421.2421 0 0 0-.4288 0L.0612 11.7752a.457.457 0 0 0 0 .4565l3.5828 6.1421a.457.457 0 0 0 .4012.2282h3.0434a.3036.3036 0 0 0 .2628-.4634l-3.5967-6.1421Zm2.8635 2.2479h3.32a.462.462 0 0 0 .4012-.2351l1.1136-2.0128c.083-.1383.0761-.3113 0-.4565l-1.577-2.6975a.2421.2421 0 0 0-.4289 0L9.5371 8.6972l-1.7984-3.071a.457.457 0 0 0-.3942-.2282H4.308a.3043.3043 0 0 0-.2628.4634l3.4445 5.9138a.47.47 0 0 0 .4012.2282Zm7.4217-.0069-3.5829 6.1421c-.1176.2075.0277.4565.2628.4565h3.0572a.453.453 0 0 0 .3943-.2282l3.5967-6.1352c.083-.1383.083-.3182 0-.4634l-3.5967-6.1421a.457.457 0 0 0-.3943-.2282h-3.0572a.3043.3043 0 0 0-.2628.4634zm1.6046-6.5985h3.0503c.166 0 .3113.0899.3943.2282l3.5828 6.1421c.083.1383.083.3182 0 .4634l-3.5828 6.1352a.457.457 0 0 1-.3943.2282h-3.0503a.3043.3043 0 0 1-.2697-.4565l3.5829-6.1421-3.5829-6.1351c-.1176-.2075.0277-.4634.2697-.4634" ]
             []
         ]
 
@@ -33228,18 +33280,18 @@ netim =
         ]
 
 
-{-| Logo icon for “Netlify”. Its default color is `#00C7B7`.
+{-| Logo icon for “Netlify”. Its default color is `#000000`.
 
 (No license information.)
 
-[Brand guidelines.](https://www.netlify.com/press/)
+[Brand guidelines.](https://www.netlify.com/about/#brand-assets)
 
 -}
 netlify : Icon
 netlify =
     toIcon "Netlify"
-        "#00C7B7"
-        [ S.path [ Sa.d "M6.49 19.04h-.23L5.13 17.9v-.23l1.73-1.71h1.2l.15.15v1.2L6.5 19.04ZM5.13 6.31V6.1l1.13-1.13h.23L8.2 6.68v1.2l-.15.15h-1.2L5.13 6.31Zm9.96 9.09h-1.65l-.14-.13v-3.83c0-.68-.27-1.2-1.1-1.23-.42 0-.9 0-1.43.02l-.07.08v4.96l-.14.14H8.9l-.13-.14V8.73l.13-.14h3.7a2.6 2.6 0 0 1 2.61 2.6v4.08l-.13.14Zm-8.37-2.44H.14L0 12.82v-1.64l.14-.14h6.58l.14.14v1.64l-.14.14Zm17.14 0h-6.58l-.14-.14v-1.64l.14-.14h6.58l.14.14v1.64l-.14.14ZM11.05 6.55V1.64l.14-.14h1.65l.14.14v4.9l-.14.14h-1.65l-.14-.13Zm0 15.81v-4.9l.14-.14h1.65l.14.13v4.91l-.14.14h-1.65l-.14-.14Z" ]
+        "#000000"
+        [ S.path [ Sa.d "m9.793 12.405 10.299 3.13c.347.106.561.053.775-.161l2.943-2.916a.616.616 0 0 0 0-.91l-2.943-2.915c-.214-.214-.428-.268-.776-.161l-10.298 3.13c-.428.133-.428.668 0 .802m-1.846 1.391L7.92 19.36c0 .562.107.855.374 1.123l3.29 3.316c.268.268.589.268.83 0l2.835-2.835c.268-.267.268-.562 0-.83l-6.607-6.606c-.294-.295-.695-.134-.695.267m0-3.585c-.027.402.401.562.696.268l6.607-6.607c.267-.268.267-.589 0-.83L12.415.18c-.24-.24-.562-.24-.83 0l-3.29 3.317c-.267.267-.374.481-.374.83zm-4.092 5.03c-.268.268-.562.268-.83 0L.19 12.405c-.267-.24-.267-.562 0-.83L3.025 8.74c.268-.267.562-.267.83 0l2.835 2.835c.267.268.267.589 0 .83z" ]
             []
         ]
 
@@ -34338,16 +34390,18 @@ nvm =
         ]
 
 
-{-| Logo icon for “Nx”. Its default color is `#143055`.
+{-| Logo icon for “Nx”. Its default color is `#0C0C0D`.
 
 (No license information.)
+
+[Brand guidelines.](https://nx.dev/brands)
 
 -}
 nx : Icon
 nx =
     toIcon "Nx"
-        "#143055"
-        [ S.path [ Sa.d "M11.987 14.138l-3.132 4.923-5.193-8.427-.012 8.822H0V4.544h3.691l5.247 8.833.005-3.998 3.044 4.759zm.601-5.761c.024-.048 0-3.784.008-3.833h-3.65c.002.059-.005 3.776-.003 3.833h3.645zm5.634 4.134a2.061 2.061 0 0 0-1.969 1.336 1.963 1.963 0 0 1 2.343-.739c.396.161.917.422 1.33.283a2.1 2.1 0 0 0-1.704-.88zm3.39 1.061c-.375-.13-.8-.277-1.109-.681-.06-.08-.116-.17-.176-.265a2.143 2.143 0 0 0-.533-.642c-.294-.216-.68-.322-1.18-.322a2.482 2.482 0 0 0-2.294 1.536 2.325 2.325 0 0 1 4.002.388.75.75 0 0 0 .836.334c.493-.105.46.36 1.203.518v-.133c-.003-.446-.246-.55-.75-.733zm2.024 1.266a.723.723 0 0 0 .347-.638c-.01-2.957-2.41-5.487-5.37-5.487a5.364 5.364 0 0 0-4.487 2.418c-.01-.026-1.522-2.39-1.538-2.418H8.943l3.463 5.423-3.379 5.32h3.54l1.54-2.366 1.568 2.366h3.541l-3.21-5.052a.7.7 0 0 1-.084-.32 2.69 2.69 0 0 1 2.69-2.691h.001c1.488 0 1.736.89 2.057 1.308.634.826 1.9.464 1.9 1.541a.707.707 0 0 0 1.066.596zm.35.133c-.173.372-.56.338-.755.639-.176.271.114.412.114.412s.337.156.538-.311c.104-.231.14-.488.103-.74z" ]
+        "#0C0C0D"
+        [ S.path [ Sa.d "M12.672 5.399h2.904c.229 0 .401.211.355.435l-2.104 10.321a3.057 3.057 0 0 1-5.788.629l-2.266-5.105a.362.362 0 0 0-.685.068l-1.468 6.57a.36.36 0 0 1-.354.284H.363a.364.364 0 0 1-.356-.435L2.104 7.85a3.061 3.061 0 0 1 5.797-.632l2.271 5.113c.142.32.61.273.685-.068l1.461-6.58a.36.36 0 0 1 .354-.284m6.297 6.597h-1.787a.363.363 0 0 1-.282-.591l1.982-2.459a.36.36 0 0 0 .002-.453l-1.992-2.505a.363.363 0 0 1 .284-.589h1.721c.11 0 .214.05.283.136l.941 1.173c.145.181.42.181.565.001l.947-1.175a.36.36 0 0 1 .282-.135h1.722c.303 0 .472.351.284.589l-1.992 2.505a.36.36 0 0 0 .001.453l1.982 2.459a.363.363 0 0 1-.282.591h-1.786a.36.36 0 0 1-.284-.137l-.87-1.094a.362.362 0 0 0-.568 0l-.869 1.094a.37.37 0 0 1-.284.137" ]
             []
         ]
 
@@ -35518,6 +35572,20 @@ openvpn =
     toIcon "OpenVPN"
         "#EA7E20"
         [ S.path [ Sa.d "M12 .357C5.385.357 0 5.69 0 12.254c0 4.36 2.358 8.153 5.896 10.204l.77-5.076a7.046 7.046 0 01-1.846-4.719c0-3.897 3.18-7.076 7.13-7.076 3.948 0 7.126 3.18 7.126 7.076 0 1.847-.717 3.488-1.846 4.77L18 22.51c3.59-2.05 6-5.899 6-10.258C24 5.69 18.615.357 12 .357zm-.05 8.157a3.786 3.786 0 00-3.796 3.795 3.738 3.738 0 002.461 3.54L9.13 23.643h5.64l-1.435-7.795c1.385-.564 2.41-1.898 2.41-3.54a3.786 3.786 0 00-3.795-3.794z" ]
+            []
+        ]
+
+
+{-| Logo icon for “OpenVSX”. Its default color is `#8B1FD6`.
+
+(No license information.)
+
+-}
+openvsx : Icon
+openvsx =
+    toIcon "OpenVSX"
+        "#8B1FD6"
+        [ S.path [ Sa.d "M3.12 0h8.86l4.421 7.667H7.56Zm3.892 8.685h8.86l-4.42 7.648h-8.86Zm9.976 0 4.42 7.648L16.988 24l-4.42-7.667Z" ]
             []
         ]
 
