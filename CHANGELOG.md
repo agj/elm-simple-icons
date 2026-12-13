@@ -11,6 +11,11 @@ Updated for Simple Icons v16.41.0.
 
 - New icons: `braveorigin`, `turbopack`.
 
+### Changed
+
+- Updated design: `apache`, `googleearthengine`, `tcs`.
+- Added: `tcs`.
+
 ## [1.23.0] (2026-11-28)
 
 [1.23.0]: https://github.com/agj/elm-simple-icons/compare/1.22.0..1.23.0
